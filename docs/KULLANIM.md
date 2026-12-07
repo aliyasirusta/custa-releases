@@ -82,3 +82,9 @@ Kayıt silmek macOS’un o anki panosunu boşaltmaz. Panoda hassas içerik kald�
 **Kapasite:** en fazla 300 sabitlenmemiş kayıt; sabitlenenler ayrıca korunur. Metin saklama süresi ve görsel disk sınırı ayarlanabilir. OCR her yazıyı doğru tanımayabilir. Arka plan görsel işleme ve küçük önizleme önbelleği kullanılır; bunlar toplam RAM sınırı veya kesintisiz performans garantisi değildir.
 
 **Açılış sorunu:** macOS güvenlik uyarısını yukarıdaki adımlarla kontrol et. Güncelleme kullanılamıyorsa Custa’dan çık, Uygulamalar’a elle taşı ve oradan yeniden aç.
+
+## Geçmişi kurtarma
+
+Geçmiş dosyası okunamazsa Custa kurtarma ekranını açar. Finder’da göster ile kayıt dosyasını kontrol et. Erişim sorununu giderdikten veya dosyayı yedeğinden geri getirdikten sonra Tekrar oku düğmesini kullan.
+
+Yerel kasada bir kayıt veya silme başarısız olursa Yeniden dene bekleyen işlemi yeniden kaydeder.
