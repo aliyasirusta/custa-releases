@@ -6,21 +6,25 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
     <link>https://github.com/aliyasirusta/custa-releases/releases</link>
     <description>Custa macOS uygulaması için imzalı güncellemeler.</description>
     <item>
-      <title>Custa 0.12.14</title>
-      <sparkle:version>0.12.14</sparkle:version>
-      <sparkle:shortVersionString>0.12.14</sparkle:shortVersionString>
+      <title>Custa 0.12.15</title>
+      <sparkle:version>0.12.15</sparkle:version>
+      <sparkle:shortVersionString>0.12.15</sparkle:shortVersionString>
       <sparkle:minimumSystemVersion>14.0.0</sparkle:minimumSystemVersion>
-      <pubDate>Mon, 23 Nov 2026 21:28:50 +0000</pubDate>
-      <description># Custa 0.12.14
+      <pubDate>Mon, 07 Dec 2026 01:24:55 +0000</pubDate>
+      <description># Custa 0.12.15
 
-Ayarlar → Pencere ve görünüm bölümünden işlem menüsünü Simgeler veya Simgeler ve adlar olarak seçebilirsin. Saydamlık yoğunluğu kaydırıcısı arka planın koyuluğunu ayarlar.
+Geçmiş dosyası okunamadığında kurtarma ekranı açılır. Finder’da dosyayı kontrol edip yedeğinden geri getirdikten veya erişim sorununu giderdikten sonra Tekrar oku ile devam edebilirsin.
 
-Boyut uyarısı yalnızca gerçekten sınırı aşan görseller için gösterilir. Alt bildirimler 8 saniye sonra kaybolur ve kapatma düğmesiyle kaldırılabilir.
+Metin ve görsel kopyalama işlemlerinin sonucu kontrol edilir. Başarısız pano yazımı sınırlı olarak tekrar denenir. Görseller mevcut PNG verisiyle kopyalanır. Fareyle satırlara gelmek listeyi kaydırmaz. İçeriği geç hazırlayan uygulamalar için pano okuması kısa süre tekrar denenir.
+
+Kayıt veya boyut sınırı nedeniyle alınmayan ekran görüntüleri tekrar tekrar işlenmez. Sınırı değiştirmek veya eski görüntüleri içe aktarmak bu kayıtları yeniden değerlendirir. Değişmeyen geçmiş için düzenli disk yazımları azaltıldı.
+
+Yerel kasada Yeniden dene başarısız kaydı veya silmeyi yeniden uygular. Şifre aramasına Sonuç bulunamadı görünümü ve Aramayı temizle düğmesi eklendi. Şifreler sekmesinde kasadaki kayıt sayısı gösterilir.
 </description>
-      <enclosure url="https://github.com/aliyasirusta/custa-releases/releases/download/v0.12.14/Custa-0.12.14-macos-universal.zip" length="2907986" type="application/octet-stream" sparkle:edSignature="qRk4a5KIFa6Icj2fCqRpZ+nZcgeRJqJW/bII7EsRRePrW5CB9Qxnu4uzkDZPoB2tFXqB80u02ruKbaxky1ISCQ=="></enclosure>
+      <enclosure url="https://github.com/aliyasirusta/custa-releases/releases/download/v0.12.15/Custa-0.12.15-macos-universal.zip" length="2938212" type="application/octet-stream" sparkle:edSignature="8Eb/2agbfX8hfR2u2oM1rRz7+jbykqxWc9fwzEOLpcJG0zsJfXdy6QXGsyIbHcV1UPmu6LLaw6/8rse21mweDw=="></enclosure>
     </item>
   </channel>
 </rss><!-- sparkle-signatures:
-edSignature: ZayYdMQ0QKEd2WjC2UQZLKf9La/CmepnRBvGU2kWMoLauYz1TfHK7Byek9O+rQ77Kp58ytdSnavL0enkezEZAw==
-length: 1633
+edSignature: 7vqOArute8PTQeoz9wS/VLiO97I5+hB2p9EVwARGJ2c/QQHamLNKEoHA20N/tIf3Os45uehSOSrNVl82hhE0Dw==
+length: 2269
 -->
