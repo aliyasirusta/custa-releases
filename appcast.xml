@@ -6,27 +6,27 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
     <link>https://github.com/aliyasirusta/custa-releases/releases</link>
     <description>Custa macOS uygulaması için imzalı güncellemeler.</description>
     <item>
-      <title>Custa 0.12.16</title>
-      <sparkle:version>0.12.16</sparkle:version>
-      <sparkle:shortVersionString>0.12.16</sparkle:shortVersionString>
+      <title>Custa 0.12.17</title>
+      <sparkle:version>0.12.17</sparkle:version>
+      <sparkle:shortVersionString>0.12.17</sparkle:shortVersionString>
       <sparkle:minimumSystemVersion>14.0.0</sparkle:minimumSystemVersion>
-      <pubDate>Thu, 24 Dec 2026 14:38:45 +0000</pubDate>
-      <description># Custa 0.12.16
+      <pubDate>Thu, 24 Dec 2026 15:03:47 +0000</pubDate>
+      <description># Custa 0.12.17
 
-Hızlı liste tasarımıyla pano paneli yenilendi. Üstte sabit arama alanı, sade araç çubuğu ve alt çizgiyle belirginleşen filtreler kullanılır. Kayıt başlıkları 13 punto, görsel önizlemeleri daha büyüktür. Saydam listenin zemini okunabilirlik için koyulaştırıldı.
+Serbest pencerenin gri başlık zemini uygulamanın temasıyla birleştirildi. Sabitleme ve taşıma kontrolleri korunur.
 
-Üç nokta dışındaki satır alanından, kısayol etiketinin üzerinden de kopyalayabilirsin. Alt çubuktaki Önizle ve Kopyala düğmeleri seçili kayda hızlı erişim sağlar. Başarılı kopyalamada geri bildirim gösterilir.
+Listedeki görsel önizlemeleri 72 × 40 yerine 92 × 56 punto gösterilir. Retina ekranlarda netlik için küçük önizleme çözünürlüğü de artırıldı.
 
-Filtre değiştirirken arama metni korunur. Şifre açıklamaları için ayrı arama kullanılır ve arama alanının konumu değişmez. Sayaç, açık filtredeki kayıt veya arama sonucu sayısını gösterir. Sabitlenenler grubu daraltılabilir.
+Şifre üreticide Kopyala, şifreyi önce panoya alır. Açıklama boşsa Şifreler bölümüne kaydetmez. Boşluklardan oluşan açıklamalar da boş sayılır. Açıklama yazılmışsa şifre açıklamasıyla kaydedilir. Kopyalama başarılı olup kayıt başarısız olursa ayrı geri bildirim gösterilir.
 
-Görsel çözünürlüğü tam görüntüyü çözmeden arka planda okunur ve sınırlı önbellekte tutulur. Geçmiş ve şifre verilerinin biçimi değişmez.
+Bilinen sorunlar devam ediyor. Bazı metin alanlarında ⌘A çalışmayabilir. Görsel çözünürlüğü büyük önizlemede görünürken liste satırında görünmeyebilir.
 
-macOS 14 ve üzeri. Apple Silicon ve Intel için Universal paket. Apple geliştirici imzası ve noter onayı bulunmaz. Kurulum için ZIP’i açıp Custa’yı elle Uygulamalar klasörüne taşıyabilirsin.
+macOS 14 ve üzeri. Apple Silicon ve Intel için Universal paket. Apple geliştirici imzası ve noter onayı bulunmaz. ZIP’i açıp Custa’yı Uygulamalar klasörüne elle taşıyabilirsin.
 </description>
-      <enclosure url="https://github.com/aliyasirusta/custa-releases/releases/download/v0.12.16/Custa-0.12.16-macos-universal.zip" length="2981529" type="application/octet-stream" sparkle:edSignature="nGNtLs4oktSUu5G4Kijf+2LyWTqv+bLG3LAUGKLnFln28IUd22/sqRkuSczdWYWhRVciC+9yjycPvgSuJJp9BQ=="></enclosure>
+      <enclosure url="https://github.com/aliyasirusta/custa-releases/releases/download/v0.12.17/Custa-0.12.17-macos-universal.zip" length="2985205" type="application/octet-stream" sparkle:edSignature="/VqRFgUaLn8TTGLig6AQ6432x1XMBW4re7nPVAyXyRLWPxmDbswiigk+tTxQIFx2BxDD1ho4AiAvT7XQg8IhCA=="></enclosure>
     </item>
   </channel>
 </rss><!-- sparkle-signatures:
-edSignature: ph4B5hxkYWVaEG95TVNyb+9lZsWcS8tXgWaJe9dXVqljScXOcjCUUfQWhm4BjQV8+ai4HTia3QneoNMH4RwmDg==
-length: 2413
+edSignature: 1bxkYZxjiaz0oqXoIU9cyWpu2jNyKflSuyOqgHxlbs9X15B0RyDVgsUuES2uc2AzY936Yb79HLcPgNaBUtDkCA==
+length: 2241
 -->
