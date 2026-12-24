@@ -6,25 +6,27 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
     <link>https://github.com/aliyasirusta/custa-releases/releases</link>
     <description>Custa macOS uygulaması için imzalı güncellemeler.</description>
     <item>
-      <title>Custa 0.12.15</title>
-      <sparkle:version>0.12.15</sparkle:version>
-      <sparkle:shortVersionString>0.12.15</sparkle:shortVersionString>
+      <title>Custa 0.12.16</title>
+      <sparkle:version>0.12.16</sparkle:version>
+      <sparkle:shortVersionString>0.12.16</sparkle:shortVersionString>
       <sparkle:minimumSystemVersion>14.0.0</sparkle:minimumSystemVersion>
-      <pubDate>Mon, 07 Dec 2026 01:24:55 +0000</pubDate>
-      <description># Custa 0.12.15
+      <pubDate>Thu, 24 Dec 2026 14:38:45 +0000</pubDate>
+      <description># Custa 0.12.16
 
-Geçmiş dosyası okunamadığında kurtarma ekranı açılır. Finder’da dosyayı kontrol edip yedeğinden geri getirdikten veya erişim sorununu giderdikten sonra Tekrar oku ile devam edebilirsin.
+Hızlı liste tasarımıyla pano paneli yenilendi. Üstte sabit arama alanı, sade araç çubuğu ve alt çizgiyle belirginleşen filtreler kullanılır. Kayıt başlıkları 13 punto, görsel önizlemeleri daha büyüktür. Saydam listenin zemini okunabilirlik için koyulaştırıldı.
 
-Metin ve görsel kopyalama işlemlerinin sonucu kontrol edilir. Başarısız pano yazımı sınırlı olarak tekrar denenir. Görseller mevcut PNG verisiyle kopyalanır. Fareyle satırlara gelmek listeyi kaydırmaz. İçeriği geç hazırlayan uygulamalar için pano okuması kısa süre tekrar denenir.
+Üç nokta dışındaki satır alanından, kısayol etiketinin üzerinden de kopyalayabilirsin. Alt çubuktaki Önizle ve Kopyala düğmeleri seçili kayda hızlı erişim sağlar. Başarılı kopyalamada geri bildirim gösterilir.
 
-Kayıt veya boyut sınırı nedeniyle alınmayan ekran görüntüleri tekrar tekrar işlenmez. Sınırı değiştirmek veya eski görüntüleri içe aktarmak bu kayıtları yeniden değerlendirir. Değişmeyen geçmiş için düzenli disk yazımları azaltıldı.
+Filtre değiştirirken arama metni korunur. Şifre açıklamaları için ayrı arama kullanılır ve arama alanının konumu değişmez. Sayaç, açık filtredeki kayıt veya arama sonucu sayısını gösterir. Sabitlenenler grubu daraltılabilir.
 
-Yerel kasada Yeniden dene başarısız kaydı veya silmeyi yeniden uygular. Şifre aramasına Sonuç bulunamadı görünümü ve Aramayı temizle düğmesi eklendi. Şifreler sekmesinde kasadaki kayıt sayısı gösterilir.
+Görsel çözünürlüğü tam görüntüyü çözmeden arka planda okunur ve sınırlı önbellekte tutulur. Geçmiş ve şifre verilerinin biçimi değişmez.
+
+macOS 14 ve üzeri. Apple Silicon ve Intel için Universal paket. Apple geliştirici imzası ve noter onayı bulunmaz. Kurulum için ZIP’i açıp Custa’yı elle Uygulamalar klasörüne taşıyabilirsin.
 </description>
-      <enclosure url="https://github.com/aliyasirusta/custa-releases/releases/download/v0.12.15/Custa-0.12.15-macos-universal.zip" length="2938212" type="application/octet-stream" sparkle:edSignature="8Eb/2agbfX8hfR2u2oM1rRz7+jbykqxWc9fwzEOLpcJG0zsJfXdy6QXGsyIbHcV1UPmu6LLaw6/8rse21mweDw=="></enclosure>
+      <enclosure url="https://github.com/aliyasirusta/custa-releases/releases/download/v0.12.16/Custa-0.12.16-macos-universal.zip" length="2981529" type="application/octet-stream" sparkle:edSignature="nGNtLs4oktSUu5G4Kijf+2LyWTqv+bLG3LAUGKLnFln28IUd22/sqRkuSczdWYWhRVciC+9yjycPvgSuJJp9BQ=="></enclosure>
     </item>
   </channel>
 </rss><!-- sparkle-signatures:
-edSignature: 7vqOArute8PTQeoz9wS/VLiO97I5+hB2p9EVwARGJ2c/QQHamLNKEoHA20N/tIf3Os45uehSOSrNVl82hhE0Dw==
-length: 2269
+edSignature: ph4B5hxkYWVaEG95TVNyb+9lZsWcS8tXgWaJe9dXVqljScXOcjCUUfQWhm4BjQV8+ai4HTia3QneoNMH4RwmDg==
+length: 2413
 -->
