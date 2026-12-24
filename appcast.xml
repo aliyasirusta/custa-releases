@@ -6,27 +6,25 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
     <link>https://github.com/aliyasirusta/custa-releases/releases</link>
     <description>Custa macOS uygulaması için imzalı güncellemeler.</description>
     <item>
-      <title>Custa 0.12.17</title>
-      <sparkle:version>0.12.17</sparkle:version>
-      <sparkle:shortVersionString>0.12.17</sparkle:shortVersionString>
+      <title>Custa 0.12.18</title>
+      <sparkle:version>0.12.18</sparkle:version>
+      <sparkle:shortVersionString>0.12.18</sparkle:shortVersionString>
       <sparkle:minimumSystemVersion>14.0.0</sparkle:minimumSystemVersion>
-      <pubDate>Thu, 24 Dec 2026 15:03:47 +0000</pubDate>
-      <description># Custa 0.12.17
+      <pubDate>Thu, 24 Dec 2026 15:27:47 +0000</pubDate>
+      <description># Custa 0.12.18
 
-Serbest pencerenin gri başlık zemini uygulamanın temasıyla birleştirildi. Sabitleme ve taşıma kontrolleri korunur.
+Serbest pencerenin üst şeridindeki tam şeffaflık düzeltildi. Üst şerit saydam temada koyu füme, koyu temada panel zeminiyle aynı opak renge geçer. Tema değiştirildiğinde şerit rengi de güncellenir.
 
-Listedeki görsel önizlemeleri 72 × 40 yerine 92 × 56 punto gösterilir. Retina ekranlarda netlik için küçük önizleme çözünürlüğü de artırıldı.
+Başlık alanı yeniden yerel pencere düzenine alındı. Arama alanının üzerindeki fazladan boşluk kaldırıldı. Taşıma, sabitleme ve alt köşelerden boyutlandırma kontrolleri korunur.
 
-Şifre üreticide Kopyala, şifreyi önce panoya alır. Açıklama boşsa Şifreler bölümüne kaydetmez. Boşluklardan oluşan açıklamalar da boş sayılır. Açıklama yazılmışsa şifre açıklamasıyla kaydedilir. Kopyalama başarılı olup kayıt başarısız olursa ayrı geri bildirim gösterilir.
-
-Bilinen sorunlar devam ediyor. Bazı metin alanlarında ⌘A çalışmayabilir. Görsel çözünürlüğü büyük önizlemede görünürken liste satırında görünmeyebilir.
+Önceki sürümdeki açıklamaya bağlı şifre kaydı ve büyük görsel önizlemeleri devam eder. Bazı metin alanlarındaki ⌘A ve liste çözünürlük etiketi sorunları bu sürümde düzeltilmedi.
 
 macOS 14 ve üzeri. Apple Silicon ve Intel için Universal paket. Apple geliştirici imzası ve noter onayı bulunmaz. ZIP’i açıp Custa’yı Uygulamalar klasörüne elle taşıyabilirsin.
 </description>
-      <enclosure url="https://github.com/aliyasirusta/custa-releases/releases/download/v0.12.17/Custa-0.12.17-macos-universal.zip" length="2985205" type="application/octet-stream" sparkle:edSignature="/VqRFgUaLn8TTGLig6AQ6432x1XMBW4re7nPVAyXyRLWPxmDbswiigk+tTxQIFx2BxDD1ho4AiAvT7XQg8IhCA=="></enclosure>
+      <enclosure url="https://github.com/aliyasirusta/custa-releases/releases/download/v0.12.18/Custa-0.12.18-macos-universal.zip" length="2991068" type="application/octet-stream" sparkle:edSignature="O4BEJLZ8eK3nnxVwUlOpQG9daLU/N4z/bCJK/CnYgslVM3otcM6db14IUjgg9qbfQ5J1APBFZT9qidCRqNOQAA=="></enclosure>
     </item>
   </channel>
 </rss><!-- sparkle-signatures:
-edSignature: 1bxkYZxjiaz0oqXoIU9cyWpu2jNyKflSuyOqgHxlbs9X15B0RyDVgsUuES2uc2AzY936Yb79HLcPgNaBUtDkCA==
-length: 2241
+edSignature: Oy4JyTbXTzwqUD4jSmoq7VZ4C+GIcm8G3hlLVGttyg82dc8PGZMkETCtnp4hILNvAOjTKBaXqHBCWNDoMYOhAQ==
+length: 2081
 -->
