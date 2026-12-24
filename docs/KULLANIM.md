@@ -78,7 +78,7 @@ Kayıt silmek macOS’un o anki panosunu boşaltmaz. Panoda hassas içerik kald�
 
 **Görsel:** seç/taşı/boyutlandır, kalem, çizgi, ok, dikdörtgen, daire, metin, kırp ve opak kapatma. Renk paleti editör içinde açılır. PNG kaydet, kopyala veya geçmişe ekle; orijinal dosya değişmez. Taslaklar düzenlenebilir şekilleri korur. PNG’ye gömülmüş eski çizimler ayrı nesne değildir.
 
-**Şifre:** anahtar düğmesi üreticiyi aynı panelde açar. Uzunluk 8–128; Yeni şifre üret yalnızca önizler, **Kopyala** kaydeder. Metin kaydından Şifrelere ekle açıklama ister; orijinal pano kaydını kaldırmaz.
+**Şifre:** anahtar düğmesi üreticiyi aynı panelde açar. Uzunluk 8–128. Yeni şifre üret yalnızca önizler. **Kopyala** şifreyi panoya alır; yalnızca boş olmayan bir açıklama yazılmışsa kasaya da kaydeder. Metin kaydından Şifrelere ekle açıklama ister; orijinal pano kaydını kaldırmaz.
 
 **Kapasite:** en fazla 300 sabitlenmemiş kayıt; sabitlenenler ayrıca korunur. Metin saklama süresi ve görsel disk sınırı ayarlanabilir. OCR her yazıyı doğru tanımayabilir. Arka plan görsel işleme ve küçük önizleme önbelleği kullanılır; bunlar toplam RAM sınırı veya kesintisiz performans garantisi değildir.
 
