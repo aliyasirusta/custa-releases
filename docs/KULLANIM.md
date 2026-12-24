@@ -22,8 +22,9 @@
 Üç noktanın üzerinde kısa süre bekle veya tıkla. İşlemler simgelerle açılır, adlarını görmek için simgenin üzerinde bekle.
 
 - Metin veya görsel satırına tıkla ya da seçip **Enter**a bas: panoya kopyalanır. Hedef uygulamada **⌘V** ile yapıştır; otomatik yapıştırma yapılmaz.
-- Arama metin ve tamamlanan OCR sonuçlarında çalışır. Filtreler: **Tümü, Metinler, Görseller, Sabitlenenler, Şifreler**.
-- Kaydın üzerinde bekle veya klavyeyle seçip **Space**e bas: büyük önizleme açılır. Görsel düzenlemek için **… → Düzenle** kullan.
+- Üstteki arama metin ve tamamlanan OCR sonuçlarında çalışır. **Tümü, Metinler, Görseller, Sabitlenenler** filtreleri arasında geçerken sorgu korunur. **Şifreler** bölümünde açıklamalar için ayrı arama kullanılır.
+- Kaydın üzerinde bekle, alttaki **Önizle** düğmesini kullan veya klavyeyle seçip **Space**e basarak büyük önizlemeyi aç. Görsel düzenlemek için **… → Düzenle** kullan.
+- **Sabitlenenler** grup başlığına tıklayarak grubu daraltabilirsin. Alt çubuktaki sayaç açık filtredeki kayıtları veya arama sonuçlarını gösterir.
 - Başlıktaki pencere düğmesi taşınabilir serbest pencereyi açar. Alt köşelerden oranı korunarak boyutlandır; iğne düğmesiyle üstte tut.
 - Menü paneli imlecin bulunduğu ekranın sağ üstünde açılır. Ayarlarda **Saydam** (varsayılan) veya **Koyu** seçebilirsin.
 - Alttaki duraklat düğmesi pano ve ekran görüntüsü takibini durdurur.

@@ -1,14 +1,14 @@
 <div align="center">
   <img src="assets/custa-banner.svg" width="100%" alt="Custa — Kopyala. Bul. Devam et.">
   <br><br>
-  <a href="https://github.com/aliyasirusta/custa-releases/releases/download/v0.12.15/Custa-0.12.15-macos-universal.zip"><img src="assets/download-macos.svg" width="272" height="56" alt="Mac için Custa’yı indir — ZIP doğrudan indirilir"></a>
-  <p><strong>v0.12.15</strong> · macOS 14 ve üzeri · Apple Silicon &amp; Intel · Universal ZIP</p>
-  <p><a href="docs/KULLANIM.md">Kullanım rehberi</a> · <a href="https://github.com/aliyasirusta/custa-releases/releases/tag/v0.12.15">Sürüm notları</a> · <a href="https://github.com/aliyasirusta/custa-releases/issues">Sorun bildir</a></p>
+  <a href="https://github.com/aliyasirusta/custa-releases/releases/download/v0.12.16/Custa-0.12.16-macos-universal.zip"><img src="assets/download-macos.svg" width="272" height="56" alt="Mac için Custa’yı indir — ZIP doğrudan indirilir"></a>
+  <p><strong>v0.12.16</strong> · macOS 14 ve üzeri · Apple Silicon &amp; Intel · Universal ZIP</p>
+  <p><a href="docs/KULLANIM.md">Kullanım rehberi</a> · <a href="https://github.com/aliyasirusta/custa-releases/releases/tag/v0.12.16">Sürüm notları</a> · <a href="https://github.com/aliyasirusta/custa-releases/issues">Sorun bildir</a></p>
 </div>
 
 ---
 
-Kopyaladığın bir metni, bağlantıyı veya ekran görüntüsünü yeniden bulmak için işini bölme. **Custa**, geçmişini menü çubuğunda toplar. **⌥⌘V** ile aç, ara ve tek tıkla kopyala.
+Kopyaladığın bir metni, bağlantıyı veya ekran görüntüsünü yeniden bulmak için işini bölme. **Custa**, geçmişini menü çubuğunda toplar. **⌥⌘V** ile aç, üstteki arama alanından bul ve tek tıkla kopyala. Filtre değiştirirken araman korunur.
 
 ### Her gün elinin altında
 
