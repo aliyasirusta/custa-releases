@@ -6,25 +6,25 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
     <link>https://github.com/aliyasirusta/custa-releases/releases</link>
     <description>Custa macOS uygulaması için imzalı güncellemeler.</description>
     <item>
-      <title>Custa 0.12.18</title>
-      <sparkle:version>0.12.18</sparkle:version>
-      <sparkle:shortVersionString>0.12.18</sparkle:shortVersionString>
+      <title>Custa 0.12.19</title>
+      <sparkle:version>0.12.19</sparkle:version>
+      <sparkle:shortVersionString>0.12.19</sparkle:shortVersionString>
       <sparkle:minimumSystemVersion>14.0.0</sparkle:minimumSystemVersion>
-      <pubDate>Thu, 24 Dec 2026 15:27:47 +0000</pubDate>
-      <description># Custa 0.12.18
+      <pubDate>Tue, 29 Dec 2026 20:32:39 +0000</pubDate>
+      <description># Custa 0.12.19
 
-Serbest pencerenin üst şeridindeki tam şeffaflık düzeltildi. Üst şerit saydam temada koyu füme, koyu temada panel zeminiyle aynı opak renge geçer. Tema değiştirildiğinde şerit rengi de güncellenir.
+Ayarlara turkuaz, turuncu, kırmızı, mavi, mor ve pembe vurgu paleti eklendi. Seçim korunur; paneldeki seçimler, düğmeler ve Custa simgesi yeni rengi kullanır.
 
-Başlık alanı yeniden yerel pencere düzenine alındı. Arama alanının üzerindeki fazladan boşluk kaldırıldı. Taşıma, sabitleme ve alt köşelerden boyutlandırma kontrolleri korunur.
+Görsel düzenlemede kalem, çizgi, ok, şekil ve metin aracı eklemeden sonra seçili kalır. Art arda çizim için aracı tekrar seçmek gerekmez. Çok ince ve çok kalın çizgi seçenekleri eklendi; opak kapatma aracı Sansürle olarak adlandırıldı.
 
-Önceki sürümdeki açıklamaya bağlı şifre kaydı ve büyük görsel önizlemeleri devam eder. Bazı metin alanlarındaki ⌘A ve liste çözünürlük etiketi sorunları bu sürümde düzeltilmedi.
+Otomatik büyük önizleme ayarlardan kapatılabilir. Bekleme süresi 0,10–2 saniye arasında ayarlanır. Boşluk tuşu ve Önizle düğmesi kullanılmaya devam eder.
 
-macOS 14 ve üzeri. Apple Silicon ve Intel için Universal paket. Apple geliştirici imzası ve noter onayı bulunmaz. ZIP’i açıp Custa’yı Uygulamalar klasörüne elle taşıyabilirsin.
+macOS 14 ve üzeri, Apple Silicon ve Intel Universal paket. Apple noter onayı bulunmaz.
 </description>
-      <enclosure url="https://github.com/aliyasirusta/custa-releases/releases/download/v0.12.18/Custa-0.12.18-macos-universal.zip" length="2991068" type="application/octet-stream" sparkle:edSignature="O4BEJLZ8eK3nnxVwUlOpQG9daLU/N4z/bCJK/CnYgslVM3otcM6db14IUjgg9qbfQ5J1APBFZT9qidCRqNOQAA=="></enclosure>
+      <enclosure url="https://github.com/aliyasirusta/custa-releases/releases/download/v0.12.19/Custa-0.12.19-macos-universal.zip" length="3028435" type="application/octet-stream" sparkle:edSignature="ZndEe2NEPXwwIjNZsvMvLhpPPbHLrEvLTH3wJYj31/QccpT0SDaGhqPU1nqfYMaYXFS6aMqrrf3J9casqL23Bg=="></enclosure>
     </item>
   </channel>
 </rss><!-- sparkle-signatures:
-edSignature: Oy4JyTbXTzwqUD4jSmoq7VZ4C+GIcm8G3hlLVGttyg82dc8PGZMkETCtnp4hILNvAOjTKBaXqHBCWNDoMYOhAQ==
-length: 2081
+edSignature: Hw9w8iFbI7dhkEHKGA1pcBwEWsTqym5qP9RejKM7QGqqMLHgDqXIu2XFGXoUmF2h1ebLhbZaKGOT775MP66yAg==
+length: 1958
 -->
