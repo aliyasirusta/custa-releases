@@ -89,3 +89,9 @@ Kayıt silmek macOS’un o anki panosunu boşaltmaz. Panoda hassas içerik kald�
 Geçmiş dosyası okunamazsa Custa kurtarma ekranını açar. Finder’da göster ile kayıt dosyasını kontrol et. Erişim sorununu giderdikten veya dosyayı yedeğinden geri getirdikten sonra Tekrar oku düğmesini kullan.
 
 Yerel kasada bir kayıt veya silme başarısız olursa Yeniden dene bekleyen işlemi yeniden kaydeder.
+
+## Renk ve önizleme tercihleri
+
+Ayarlar bölümünde vurgu rengini paletten seçebilir veya Diğer renkler ile özel renk belirleyebilirsin. Otomatik büyük önizleme kapatılabilir; bekleme süresi 0,10–2 saniye arasında ayarlanır. Boşluk ve Önizle düğmesi bu ayardan bağımsızdır.
+
+Editörde seçilen çizim aracı her çizimden sonra seçili kalır. Nesneleri taşımak veya boyutlandırmak için Seç aracına geç.
